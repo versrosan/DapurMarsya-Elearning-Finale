@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DapurMarsya — Recipe &amp; Food Journal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <section class="navbar-container">
+      <a href="#home" class="brand-logo">Dapur<span>Marsya</span></a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#recipes">Recipes</a></li>
+          <li><a href="#recipe-guide">Recipe Guide</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </section>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero-section">
+      <article class="hero-content">
+        <p class="hero-promo">Cook Something Special Today</p>
+        <h1>Discover Delicious Recipes</h1>
+        <p>
+          Welcome to <strong>DapurMarsya</strong>, your warm bakery and <em>food journal</em> filled with
+          homemade pastries, comforting meals, and sweet treats made simple for every kitchen.
+        </p>
+        <a href="#recipes" class="btn-primary">Explore Recipes</a>
+      </article>
+
+      <figure class="hero-media">
+        <img src="" alt="Freshly baked pastries, croissants, and artisan bread in a warm bakery basket">
+        <figcaption>Fresh homemade bakery favorites from DapurMarsya kitchen.</figcaption>
+      </figure>
+    </section>
+
+    <section id="categories" class="section-wrapper">
+      <hgroup class="section-header">
+        <p class="section-eyebrow">Browse by Mood</p>
+        <h2>Recipe Categories</h2>
+        <p>Pick a category to start your next baking or cooking session at home.</p>
+      </hgroup>
+
+      <section class="categories-grid">
+        <article class="category-card">
+          <img src="" alt="Warm breakfast pancakes and croissants on a plate">
+          <h3>Breakfast</h3>
+        </article>
+
+        <article class="category-card">
+          <img src="" alt="Savory homemade main course pasta and pizza">
+          <h3>Main Course</h3>
+        </article>
+
+        <article class="category-card">
+          <img src="" alt="Sweet bakery dessert pie and chocolate cake">
+          <h3>Dessert</h3>
+        </article>
+
+        <article class="category-card">
+          <img src="" alt="Refreshing iced drinks and warm morning coffee">
+          <h3>Drinks</h3>
+        </article>
+      </section>
+    </section>
+
+    <section class="benefits-banner">
+      <section class="benefits-grid">
+        <article class="benefit-item">
+          <span class="benefit-badge">01</span>
+          <h3>Easy Recipes</h3>
+          <p>Simple pantry ingredients and clear measurements anyone can follow with confidence.</p>
+        </article>
+
+        <article class="benefit-item">
+          <span class="benefit-badge">02</span>
+          <h3>Step-by-Step Guide</h3>
+          <p>Structured cooking tables, video tutorials, and audio guides for stress-free prep.</p>
+        </article>
+
+        <article class="benefit-item">
+          <span class="benefit-badge">03</span>
+          <h3>Delicious Homemade Food</h3>
+          <p>Bakery-quality flavor baked fresh in your own kitchen for family and friends.</p>
+        </article>
+      </section>
+    </section>
+
+    <section id="recipes" class="section-wrapper">
+      <hgroup class="section-header">
+        <p class="section-eyebrow">Latest Journal</p>
+        <h2>Featured Recipes</h2>
+        <p>Eight handpicked recipes tested in our kitchen for reliable, tasty results.</p>
+      </hgroup>
+
+      <section class="recipes-grid">
+        <article class="recipe-card">
+          <img src="" alt="Golden flaky chocolate croissant on a wooden board">
+          <h3>Chocolate Croissant</h3>
+          <p class="recipe-desc">Buttery, flaky pastry layers wrapped around rich melted dark chocolate.</p>
+          <p class="recipe-meta">
+            <span>45 mins</span>
+            <span>Medium</span>
+          </p>
+          <a href="recipes/chococroissant.html" class="btn-outline">View Recipe</a>
+        </article>
+
+        <article class="recipe-card">
+          <img src="" alt="Stack of fluffy strawberry pancakes with syrup">
+          <h3>Strawberry Pancakes</h3>
+          <p class="recipe-desc">Light and fluffy morning pancakes topped with fresh sliced strawberries.</p>
+          <p class="recipe-meta">
+            <span>20 mins</span>
+            <span>Easy</span>
+          </p>
+          <a href="#recipe-guide" class="btn-outline">View Recipe</a>
+        </article>
+
+        <article class="recipe-card">
+          <img src="" alt="Homemade pizza with melted mozzarella and basil leaves">
+          <h3>Homemade Pizza</h3>
+          <p class="recipe-desc">Crisp golden crust baked with tangy tomato sauce and fresh mozzarella.</p>
+          <p class="recipe-meta">
+            <span>50 mins</span>
+            <span>Medium</span>
+          </p>
+          <a href="#recipe-guide" class="btn-outline">View Recipe</a>
+        </article>
+
+        <article class="recipe-card">
+          <img src="" alt="Bowl of creamy garlic parmesan pasta with herbs">
+          <h3>Creamy Pasta</h3>
+          <p class="recipe-desc">Silky parmesan cream sauce tossed with al dente fettuccine and herbs.</p>
+          <p class="recipe-meta">
+            <span>25 mins</span>
+            <span>Easy</span>
+          </p>
+          <a href="#recipe-guide" class="btn-outline">View Recipe</a>
+        </article>
+
+        <article class="recipe-card">
+          <img src="" alt="Warm blueberry muffin with golden crumb topping">
+          <h3>Blueberry Muffin</h3>
+          <p class="recipe-desc">Soft bakery-style muffins bursting with juicy blueberries and vanilla.</p>
+          <p class="recipe-meta">
+            <span>35 mins</span>
+            <span>Easy</span>
+          </p>
+          <a href="#recipe-guide" class="btn-outline">View Recipe</a>
+        </article>
+
+        <article class="recipe-card">
+          <img src="" alt="Glazed chicken teriyaki served with sesame seeds">
+          <h3>Chicken Teriyaki</h3>
+          <p class="recipe-desc">Tender pan-seared chicken glazed in sweet and savory homemade teriyaki.</p>
+          <p class="recipe-meta">
+            <span>30 mins</span>
+            <span>Easy</span>
+          </p>
+          <a href="#recipe-guide" class="btn-outline">View Recipe</a>
+        </article>
+
+        <article class="recipe-card">
+          <img src="" alt="Classic lattice apple pie fresh from the oven">
+          <h3>Apple Pie</h3>
+          <p class="recipe-desc">Warm spiced cinnamon apples tucked inside a crisp golden lattice crust.</p>
+          <p class="recipe-meta">
+            <span>65 mins</span>
+            <span>Hard</span>
+          </p>
+          <a href="#recipe-guide" class="btn-outline">View Recipe</a>
+        </article>
+
+        <article class="recipe-card">
+          <img src="" alt="Slice of moist chocolate layer cake with ganache">
+          <h3>Chocolate Cake</h3>
+          <p class="recipe-desc">Rich cocoa sponge layered with smooth, velvety chocolate ganache.</p>
+          <p class="recipe-meta">
+            <span>60 mins</span>
+            <span>Medium</span>
+          </p>
+          <a href="#recipe-guide" class="btn-outline">View Recipe</a>
+        </article>
+      </section>
+    </section>
+
+    <section id="recipe-guide" class="media-section">
+      <section class="section-wrapper">
+        <hgroup class="section-header">
+          <p class="section-eyebrow">Interactive Study Guide</p>
+          <h2>Recipe &amp; Media Guide</h2>
+          <p>Use the quick links below to jump directly to the recipe table, cooking video, or audio guide.</p>
+        </hgroup>
+
+        <nav class="sub-nav" aria-label="Recipe guide navigation">
+          <a href="#recipe-table">Recipe Table</a>
+          <a href="#cooking-video">Cooking Video</a>
+          <a href="#cooking-audio">Cooking Audio</a>
+        </nav>
+
+        <article id="recipe-table" class="media-block">
+          <h3>1. Recipe Table</h3>
+          <p>Quick overview of cooking duration and difficulty level for each featured recipe.</p>
+
+          <table>
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Recipe Name</th>
+                <th>Category</th>
+                <th>Cooking Time</th>
+                <th>Difficulty</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Chocolate Croissant</td><td>Breakfast</td><td>45 mins</td><td>Medium</td></tr>
+              <tr><td>2</td><td>Strawberry Pancakes</td><td>Breakfast</td><td>20 mins</td><td>Easy</td></tr>
+              <tr><td>3</td><td>Homemade Pizza</td><td>Main Course</td><td>50 mins</td><td>Medium</td></tr>
+              <tr><td>4</td><td>Creamy Pasta</td><td>Main Course</td><td>25 mins</td><td>Easy</td></tr>
+              <tr><td>5</td><td>Blueberry Muffin</td><td>Dessert</td><td>35 mins</td><td>Easy</td></tr>
+              <tr><td>6</td><td>Chicken Teriyaki</td><td>Main Course</td><td>30 mins</td><td>Easy</td></tr>
+              <tr><td>7</td><td>Apple Pie</td><td>Dessert</td><td>65 mins</td><td>Hard</td></tr>
+              <tr><td>8</td><td>Chocolate Cake</td><td>Dessert</td><td>60 mins</td><td>Medium</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <section class="media-grid">
+          <article id="cooking-video" class="media-block">
+            <h3>2. Cooking Video</h3>
+            <p>Watch our step-by-step pastry folding and baking tutorial.</p>
+            <video controls>
+              <source src="assets/videos/cooking-tutorial.mp4" type="video/mp4">
+              Your browser does not support the HTML5 video tag.
+            </video>
+          </article>
+
+          <article id="cooking-audio" class="media-block">
+            <h3>3. Cooking Audio</h3>
+            <p>Listen to hands-free kitchen timer cues and chef narration while you bake.</p>
+            <audio controls>
+              <source src="assets/audio/cooking-guide.mp3" type="audio/mpeg">
+              Your browser does not support the HTML5 audio tag.
+            </audio>
+          </article>
+        </section>
+      </section>
+    </section>
+
+    <section id="about" class="section-wrapper">
+      <hgroup class="section-header">
+        <p class="section-eyebrow">Kitchen Notes</p>
+        <h2>Cooking Tips</h2>
+        <p>Essential habits from our bakery journal to help every recipe turn out right.</p>
+      </hgroup>
+
+      <section class="tips-layout">
+        <article class="tips-card">
+          <h3>Step-by-Step Prep Order</h3>
+          <ol>
+            <li>Read the full recipe and gather all ingredients before turning on the stove.</li>
+            <li>Preheat your oven at least 15 minutes before baking pastries or pies.</li>
+            <li>Measure dry and wet ingredients separately for consistent dough texture.</li>
+            <li>Let baked goods cool on a wire rack before slicing or glazing.</li>
+          </ol>
+        </article>
+
+        <article class="tips-card">
+          <h3>Everyday Bakery Secrets</h3>
+          <ul>
+            <li>Use room-temperature butter and eggs for smoother cake batters.</li>
+            <li>Line baking trays with parchment paper to prevent sticking.</li>
+            <li>Taste sauces as they simmer and adjust seasoning near the end.</li>
+            <li>Store dry ingredients in airtight jars away from direct sunlight.</li>
+          </ul>
+        </article>
+
+        <aside class="journal-note">
+          <b>Baker's Note:</b> Always check your oven temperature with a thermometer because
+          <i>accurate heat</i> is <u>the most important secret</u> to <mark>golden, evenly baked pastries</mark>.
+        </aside>
+      </section>
+    </section>
+
+    <section class="request-section">
+      <section class="request-container">
+        <article class="request-info">
+          <p class="section-eyebrow">Share Your Idea</p>
+          <h2>Request a Recipe</h2>
+          <p>
+            Have a favorite pastry, comfort dish, or drink you would love to see in our next food journal?
+            Send us your request using the form beside this note.
+          </p>
+          <p>
+            <strong>DapurMarsya</strong> updates its kitchen table every week with reader-requested recipes.
+          </p>
+        </article>
+
+        <form class="request-form" action="#" method="post">
+          <p class="form-group">
+            <label for="visitor-name">Name</label>
+            <input type="text" id="visitor-name" name="name" placeholder="Enter your full name" required>
+          </p>
+
+          <p class="form-group">
+            <label for="visitor-email">Email</label>
+            <input type="email" id="visitor-email" name="email" placeholder="you@example.com" required>
+          </p>
+
+          <p class="form-group">
+            <label for="recipe-category">Recipe Category</label>
+            <select id="recipe-category" name="category">
+              <option value="breakfast">Breakfast</option>
+              <option value="main-course">Main Course</option>
+              <option value="dessert">Dessert</option>
+              <option value="drinks">Drinks</option>
+            </select>
+          </p>
+
+          <p class="form-group">
+            <label for="recipe-message">Recipe Request</label>
+            <textarea id="recipe-message" name="request" rows="4" placeholder="Tell us which dish or pastry you want to learn..." required></textarea>
+          </p>
+
+          <button type="submit" class="btn-primary">Send Recipe Request</button>
+        </form>
+      </section>
+    </section>
+
+  </main>
+
+  <footer>
+    <section class="footer-inner">
+      <article>
+        <p class="footer-brand">Dapur<span>Marsya</span></p>
+        <p class="footer-desc">
+          A warm bakery and food journal sharing simple, tested homemade recipes for everyday kitchens.
+        </p>
+      </article>
+
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#recipes">Recipes</a></li>
+          <li><a href="#recipe-guide">Recipe Guide</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <p class="footer-copy">&copy; 2026 DapurMarsya. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

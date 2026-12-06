@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Request &amp; Contact — DapurMarsya</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header>
+    <section class="navbar-container">
+      <a href="../index.html#home" class="brand-logo">Dapur<span>Marsya</span></a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#categories">Categories</a></li>
+          <li><a href="../index.html#recipes">Recipes</a></li>
+          <li><a href="../index.html#recipe-guide">Recipe Guide</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </section>
+  </header>
+
+  <main class="page-container">
+
+    <a href="../index.html#home" class="back-link">&larr; Back to DapurMarsya Home</a>
+
+    <section class="page-intro">
+      <p class="section-eyebrow">Community Kitchen</p>
+      <h1>Recipe Request &amp; Contact</h1>
+      <p>
+        Have a pastry, comfort dish, or drink you want us to test in the <strong>DapurMarsya</strong> kitchen?
+        Send your recipe idea or baking question using the form below.
+      </p>
+    </section>
+
+    <section class="contact-grid">
+
+      <aside class="contact-info-card">
+        <article>
+          <h2>Get in Touch</h2>
+          <p>Our bakery journal team reads every message and tests reader-requested dishes weekly.</p>
+        </article>
+
+        <ul class="contact-details-list">
+          <li>
+            <span class="detail-label">Kitchen Email</span>
+            <span class="detail-value">kitchen@dapurmarsya.id</span>
+          </li>
+          <li>
+            <span class="detail-label">Baking Studio Hours</span>
+            <span class="detail-value">Monday &ndash; Saturday, 08:00 &ndash; 17:00</span>
+          </li>
+          <li>
+            <span class="detail-label">Location</span>
+            <span class="detail-value">Jl. Melati Bakery No. 14, Bandung</span>
+          </li>
+        </ul>
+
+        <figure class="kitchen-figure">
+          <img src="" alt="Warm bakery test kitchen counter with mixing bowls and recipe notebook">
+          <figcaption>DapurMarsya test kitchen &amp; recipe journal desk.</figcaption>
+        </figure>
+
+        <p class="schedule-note">
+          <b>Weekly Pick:</b> Every Friday we select <mark>two reader requests</mark> to feature in our Recipe &amp; Media Guide.
+        </p>
+      </aside>
+
+      <article class="request-form-card">
+        <h2>Send Your Request</h2>
+        <p class="form-subtitle">Fill in the details below so we can tailor the recipe to your kitchen.</p>
+
+        <form class="contact-form" action="#" method="post">
+          <section class="form-row-two">
+            <p class="form-group">
+              <label for="req-name">Full Name</label>
+              <input type="text" id="req-name" name="name" placeholder="e.g. Sari Wulandari" required>
+            </p>
+
+            <p class="form-group">
+              <label for="req-email">Email Address</label>
+              <input type="email" id="req-email" name="email" placeholder="sari@example.com" required>
+            </p>
+          </section>
+
+          <section class="form-row-two">
+            <p class="form-group">
+              <label for="req-topic">Message Topic</label>
+              <select id="req-topic" name="topic">
+                <option value="recipe-request">Request a New Recipe</option>
+                <option value="baking-question">Baking Question</option>
+                <option value="ingredient-swap">Ingredient Substitution</option>
+                <option value="feedback">General Feedback</option>
+              </select>
+            </p>
+
+            <p class="form-group">
+              <label for="req-category">Recipe Category</label>
+              <select id="req-category" name="category">
+                <option value="breakfast">Breakfast</option>
+                <option value="main-course">Main Course</option>
+                <option value="dessert">Dessert</option>
+                <option value="drinks">Drinks</option>
+              </select>
+            </p>
+          </section>
+
+          <p class="form-group">
+            <label for="req-difficulty">Preferred Difficulty</label>
+            <select id="req-difficulty" name="difficulty">
+              <option value="easy">Easy (Beginner Friendly)</option>
+              <option value="medium">Medium (Weekend Project)</option>
+              <option value="hard">Hard (Artisan Bakery)</option>
+            </select>
+          </p>
+
+          <p class="form-group">
+            <label for="req-message">Recipe Request or Message</label>
+            <textarea id="req-message" name="message" rows="5" placeholder="Describe the dish, flavor, or dietary preference you would like us to cover..." required></textarea>
+          </p>
+
+          <button type="submit" class="btn-primary">Send Recipe Request</button>
+        </form>
+      </article>
+
+    </section>
+
+    <section class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <section class="faq-grid">
+        <article class="faq-card">
+          <h3>How soon are requests published?</h3>
+          <p>Selected recipes are tested twice in our kitchen and published within one to two weeks in the Featured Recipes section.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>Can I ask for ingredient swaps?</h3>
+          <p>Yes! Mention any allergies or pantry limits in your message, and we will include practical alternatives in the recipe notes.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>Do new recipes include video?</h3>
+          <p>Most pastry and folding recipes include both a step-by-step video tutorial and an audio timer guide in the Recipe Guide.</p>
+        </article>
+      </section>
+    </section>
+
+  </main>
+
+  <footer>
+    <section class="footer-inner">
+      <article>
+        <p class="footer-brand">Dapur<span>Marsya</span></p>
+        <p class="footer-desc">
+          A warm bakery and food journal sharing simple, tested homemade recipes for everyday kitchens.
+        </p>
+      </article>
+
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#categories">Categories</a></li>
+          <li><a href="../index.html#recipes">Recipes</a></li>
+          <li><a href="../index.html#recipe-guide">Recipe Guide</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <p class="footer-copy">&copy; 2026 DapurMarsya. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
